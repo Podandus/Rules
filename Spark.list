@@ -1,0 +1,10 @@
+host-suffix, smartmailcloud.com, Spark
+host-suffix, yeah.net, Spark
+host-suffix, mail.yahoo.com, Spark
+host, smtp.aol.com, Spark
+host, imap.aol.com, Spark
+host, smtp.mail.att.net, Spark
+host, imap.mail.att.net, Spark
+host, imap.gmail.com, Spark
+host, smtp.gmail.com, Spark
+
